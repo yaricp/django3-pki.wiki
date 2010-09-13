@@ -1,1 +1,1 @@
-Screenshots: [[http://www.linuxaddicted.de/blog/projects/django-pki/]]
+Welcome to the django-pki wiki!
