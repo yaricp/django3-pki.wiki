@@ -12,10 +12,15 @@ It is full worked project with system authentification and users accounts.
 5. pip install -r requirements.txt
 6. python manage.py syncdb
 7. python manage.py loaddata eku_and_ku.json
+
 For debugging start with env variable DJANGO_DEBUG=true
+
 env DJANGO_DEBUG=true python manage.py runserver
+
 For main mode on work server start:
+
 python manage.py runserver yourservername.com:80
+
 or use UWSGI
 
 ## Settings
